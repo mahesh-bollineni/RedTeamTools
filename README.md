@@ -956,6 +956,7 @@ git clone https://github.com/metac0rtex/GitHarvester; cd GitHarvester
 
 TruffleHog is a tool that scans git repositories and looks for high-entropy strings and patterns that may indicate the presence of secrets, such as passwords and API keys. With TruffleHog, you can quickly and easily find sensitive information that may have been accidentally committed and pushed to a repository.
 
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous penetration testing platform. 50 specialist agents over MCP, 80+ offensive tools, proof of exploitation on every finding, runs locally.
 **Install (Binaries):** [Link](https://github.com/trufflesecurity/trufflehog/releases)
 
 **Install (Go):**
